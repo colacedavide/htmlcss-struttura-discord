@@ -1,167 +1,228 @@
-/* Reset */ 
-*{
+/* Reset */
+* {
     margin: 0;
     padding: 0px;
     box-sizing: border-box;
 }
+
 .controll
+
 /* - Header - */
-.controll header{
+.controll header {
     background-color: #00008B;
     border-bottom: solid 4px #ADD8E6;
 }
-.controll nav{
+
+.controll nav {
     background-color: #ADD8E6;
 }
-.controll header .container{
+
+.controll header .container {
     height: 50px;
     background-color: #DAA520;
 }
-.controll nav .container div{
+
+.controll nav .container div {
     border: dashed 2px black;
 }
-.controll .link{
+
+.controll .link {
     width: 750px;
 }
-.controll.box{
+
+.controll.box {
     height: 415px;
     background-color: #EE82EE;
     border: dashed 2px black;
 }
+
 /* - Main - */
-.controll section .container{
+.controll section .container {
     height: 520px;
 }
-.controll section .first{
+
+.controll section .first {
     background-color: #ff06ff;
 }
-.controll .primo{
+
+.controll .primo {
     background-color: #1E90FF;
 }
-.controll .secondo{
+
+.controll .secondo {
     background-color: #FFC0CB;
 }
-.controll .primo, .controll .secondo{
+
+.controll .primo,
+.controll .secondo {
     border: dashed 2px black;
 }
-.controll .container2{
+
+.controll .container2 {
     background-color: #228B22;
     border: dashed 2px black;
     height: 935px;
 }
+
 /* - Footer - */
-.controll footer{
+.controll footer {
     background-color: #23272A;
 }
-.controll footer .container{
+
+.controll footer .container {
     height: 600px;
 }
-.controll .footerBottom{
+
+.controll .footerBottom {
     border-color: #D7D7D8;
     height: 115px;
 }
-.controll .primaColonna{
+
+.controll .primaColonna {
     background-color: #F08080;
     border: dashed 2px black;
 }
-.controll .secondaColonna{
+
+.controll .secondaColonna {
     background-color: #20B2AA;
     border: dashed 2px black;
 }
-.controll .secondaColonna div{
+
+.controll .secondaColonna div {
     border: dashed 2px white;
     flex-grow: 1;
 }
-.controll .footerBottom .container{
+
+.controll .footerBottom .container {
     height: 85px;
     background-color: #7FFFD4;
 }
-.controll .footerBottom .container div{
+
+.controll .footerBottom .container div {
     height: 40px;
     background-color: #FFB6C1;
     border: dashed 2px black;
     text-align: center;
 }
-.controll .logoFooter{
+
+.controll .logoFooter {
     width: 70px;
 }
-.controll .bottoneFooter{
+
+.controll .bottoneFooter {
     width: 100px;
 }
 
-.container, .container2{
+.container,
+.container2 {
     width: 1250px;
     margin: 0 auto;
 }
-.container{
+
+.container {
     display: flex;
     justify-content: space-between;
 }
+
 /* Header */
-nav{
+nav {
     padding: 17px;
 }
-.controll nav .container div{
+
+.controll nav .container div {
     font-size: 20px;
     line-height: 20px;
     padding: 15px 10px;
 }
-.logo, .login{
+
+.logo,
+.login {
     flex-grow: 1;
 }
-.login{
+
+.login {
     text-align: right;
 }
-.link{
+
+.link {
     text-align: center;
 }
-.box{
+
+.box {
     width: 950px;
     margin: 50px auto;
 }
+
 /* Main */
-section:nth-child(even){
+section:nth-child(even) {
     background-color: #D3D3D3;
 }
-section{
+
+section {
     padding: 52px 0;
 }
-.secondo{
+
+.secondo {
     width: 500px;
 }
-.primo{
+
+.primo {
     flex-grow: 1;
 }
+
 /* Footer */
-footer{
+footer {
     padding-top: 10px;
 }
-footer .container{
+
+footer .container {
     margin-bottom: 45px;
 }
-.footerBottom{
+
+.footerBottom {
     border-top: 2px solid;
     height: 115px;
     padding-top: 28px;
 }
-.primaColonna{
+
+.primaColonna {
     flex-grow: 1;
 }
-.secondaColonna{
+
+.secondaColonna {
     flex-grow: 2;
     display: flex;
     justify-content: space-around;
 }
-.footerBottom .container div{
+
+.footerBottom .container div {
     padding: 10px;
     align-self: center;
 }
-.controll .container-first{
-    background-color: #f200cd;
-    border: dashed 2px black;
-    height: 935px;
+
+.controll .container-first {
+
+    height: 450px;
+    
 }
-.container, .container-first {
+
+section.colore {
+    background-color: #00008B;
+}
+
+.container,
+.container-first {
     width: 1250px;
     margin: 0 auto;
+    padding-left: 160px;
+    padding-right: 160px;
+}
+
+.container-first .first {
+    background-color: #f200cd;
+    height: 100%;
+    margin: 0 80px;
+    border: dashed 2px rgb(56, 1, 207);
+
+
 }
