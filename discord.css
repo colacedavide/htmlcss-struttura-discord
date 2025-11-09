@@ -4,7 +4,7 @@
     padding: 0px;
     box-sizing: border-box;
 }
-
+.controll
 /* - Header - */
 .controll header{
     background-color: #00008B;
@@ -31,6 +31,9 @@
 /* - Main - */
 .controll section .container{
     height: 520px;
+}
+.controll section .first{
+    background-color: #ff06ff;
 }
 .controll .primo{
     background-color: #1E90FF;
@@ -152,4 +155,13 @@ footer .container{
 .footerBottom .container div{
     padding: 10px;
     align-self: center;
+}
+.controll .container-first{
+    background-color: #f200cd;
+    border: dashed 2px black;
+    height: 935px;
+}
+.container, .container-first {
+    width: 1250px;
+    margin: 0 auto;
 }
